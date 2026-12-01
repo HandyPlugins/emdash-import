@@ -38,12 +38,12 @@
 		"emdash": ">=1.2.0 <2.0.0"
 	},
 	"devDependencies": {
-		"@emdash-cms/plugin-cli": "0.13.3",
+		"@emdash-cms/plugin-cli": "0.13.7",
 		"@emdash-cms/plugin-test": "0.2.8",
-		"emdash": "1.2.0",
+		"emdash": "1.6.0",
 		"typescript": "7.0.2",
-		"vite": "8.3.5",
+		"vite": "8.4.0",
 		"vitest": "4.1.11"
 	},
-	"dependencies": { "@emdash-cms/blocks": "1.2.0", "csv-parse": "7.0.3", "zod": "4.6.6" }
+	"dependencies": { "@emdash-cms/blocks": "1.6.0", "csv-parse": "7.0.3", "zod": "4.6.7" }
 }
